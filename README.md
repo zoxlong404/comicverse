@@ -39,6 +39,8 @@ comicverse/
 ├── episode5.html       # Episode #5 (Work in Progress)
 ├── episode6.html       # Episode #6 (Draft)
 ├── images/             # Episode covers and character portraits
+├── robots.txt          # Search engine crawler rules
+├── sitemap.xml         # Sitemap for published pages
 ├── .editorconfig       # Editor formatting rules
 ├── .gitignore          # Git ignore rules
 ├── LICENSE             # MIT License
