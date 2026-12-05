@@ -32,6 +32,7 @@ ComicVerse is a static webcomic showcase built with vanilla HTML and CSS, featur
 comicverse/
 ├── index.html          # Main landing page (episodes grid & OG characters)
 ├── style.css           # Global stylesheet for homepage and episode pages
+├── navigation.js       # Back-to-home navigation, keyboard shortcuts & prefetching
 ├── episode1.html       # Episode #1 - The Gathering
 ├── episode2.html       # Episode #2 - The Context-less Chutiyapa
 ├── episode3.html       # Episode #3 - The Controversy
@@ -39,6 +40,7 @@ comicverse/
 ├── episode5.html       # Episode #5 (Work in Progress)
 ├── episode6.html       # Episode #6 (Draft)
 ├── images/             # Episode covers and character portraits
+├── googlec48a6e0f836b0955.html # Google Search Console verification
 ├── robots.txt          # Search engine crawler rules
 ├── sitemap.xml         # Sitemap for published pages
 ├── .editorconfig       # Editor formatting rules
